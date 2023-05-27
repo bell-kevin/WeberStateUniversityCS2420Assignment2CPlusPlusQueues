@@ -1,4 +1,10 @@
-# Homework – Queues Brad Peterson – Weber State University  
+# Homework – Queues 
+
+Assignment 2
+
+CS 2420
+
+Brad Peterson – Weber State University  
 
 The goals of this assignment are to: 
  
